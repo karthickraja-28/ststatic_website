@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Simple Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="navbar">
+      <a class="logo" href="#home">MyWebsite</a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="tag">WELCOME TO MY WEBSITE</p>
+        <h1>Build Your Ideas<br><span>With Creativity</span></h1>
+        <p>A simple and clean website made using HTML, CSS and JavaScript.</p>
+        <a class="btn" href="#about">Explore More</a>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <h2>About Us</h2>
+      <p class="section-intro">We create simple, useful and creative digital experiences.</p>
+      <div class="about-card">
+        <div class="about-icon">💡</div>
+        <div>
+          <h3>Who We Are</h3>
+          <p>This is a beginner-friendly static website. You can change the text, colours and images to make it your own.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <h2>Our Services</h2>
+      <p class="section-intro">A few things you can showcase on your website.</p>
+      <div class="cards">
+        <article class="card"><div class="card-icon">💻</div><h3>Web Design</h3><p>Clean and responsive website layouts.</p></article>
+        <article class="card"><div class="card-icon">🎨</div><h3>Creative Ideas</h3><p>Simple designs with a modern look.</p></article>
+        <article class="card"><div class="card-icon">📱</div><h3>Responsive</h3><p>Pages that work on mobile and desktop.</p></article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <h2>Contact Us</h2>
+      <p class="section-intro">Have a question? Send a message below.</p>
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your name" required>
+        <input type="email" id="email" placeholder="Your email" required>
+        <textarea id="message" rows="4" placeholder="Your message" required></textarea>
+        <button class="btn" type="submit">Send Message</button>
+      </form>
+      <p id="formMessage" class="form-message"></p>
+    </section>
+  </main>
+
+  <footer><p>© 2026 MyWebsite. Made with HTML, CSS & JavaScript.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
